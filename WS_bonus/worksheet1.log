@@ -173,3 +173,8 @@ When you see the `$` prompt in xv6, just type:
   170  cd ~/xv6-labs-2023
   171  ./grade-lab-util sleep
   172  history > worksheet1.log
+  173  # Go to your cs149/WS_bonus directory
+  174  cd ~/Desktop/cs149/WS_bonus
+  175  # Copy the files you need to submit
+  176  cp ~/xv6-labs-2023/user/sleep.c .
+  177  cp ~/xv6-labs-2023/worksheet1.log .
