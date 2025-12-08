@@ -154,7 +154,6 @@
   154  # Verify installation
   155  riscv64-linux-gnu-gcc --version
   156  cd ~
-  157  # Clone the correct repository for the assignment
   158  git clone git://g.csail.mit.edu/xv6-labs-2023
   159  cd xv6-labs-2023
   160  cd ~/xv6-labs-2023/user
@@ -165,16 +164,10 @@
   165  make qemu
   166  cd ~/xv6-labs-2023
   167  make qemu
-  168  ```
-
-When you see the `$` prompt in xv6, just type:
-```
   169  sleep 10
   170  cd ~/xv6-labs-2023
   171  ./grade-lab-util sleep
   172  history > worksheet1.log
-  173  # Go to your cs149/WS_bonus directory
   174  cd ~/Desktop/cs149/WS_bonus
-  175  # Copy the files you need to submit
   176  cp ~/xv6-labs-2023/user/sleep.c .
   177  cp ~/xv6-labs-2023/worksheet1.log .
