@@ -1,0 +1,175 @@
+    1  pwd
+    2  wget http://www.apuebook.com/src.3e.tar.gz
+    3  sudo_root
+    4  sudo su
+    5  wget http://www.apuebook.com/src.3e.tar.gz
+    6  gunzip src.3e.tar.gz
+    7  tar xvf src.3e.tar
+    8  cd fileio
+    9  cd fileio/ directory
+   10  cd apue.3e/fileio
+   11  nano mycat.c
+   12  make all
+   13  ./mycat < mycat.c > output.txt
+   14  cd ~/apue.3e/signals
+   15  ls
+   16  nano singusr.c
+   17  nano sigusr.c
+   18  make all
+   19  ./sigusr &
+   20  kill -SIGUSR1 879
+   21  kill -SIGUSR2 879
+   22  kill -SIGCONT 879
+   23  kill -9 879
+   24  history > cmds.log
+   25  cp ~/apue.3e/signals/sigusr.c ~/Desktop/
+   26  cp ~/apue.3e/signals/cmds.log ~/Desktop/
+   27  cd ~/apue.3e/signals
+   28  ls -l sigusr.c
+   29  cp sigusr.c ~/Desktop/
+   30  cd ~/apue.3e/signals
+   31  ls sigusr.c cmds.log
+   32  cp sigusr.c cmds.log /mnt/c/Users/yacin/OneDrive/Desktop/
+   33  pwd
+   34  cd C:\Users\yacin\Desktop
+   35  cd home
+   36  cd ~ home
+   37  cd yacine
+   38  pwd
+   39  cd home
+   40  pwd
+   41  cd /home
+   42  cd /Desktop
+   43  ls -latr ; mkdir cs149 ; cd cs149
+   44  pwd
+   45  cd /home
+   46  cd
+   47  ls -latr ; mkdir cd149 ; cd cs149
+   48  pwd
+   49  cd /home
+   50  cd
+   51  ls -latr ; mkdir cs149 ; cd cs149
+   52  date
+   53  pwd
+   54  cd ~
+   55  cd Desktop/cs149
+   56  cd cs149
+   57  ls -latr
+   58  echo$?
+   59  pwd
+   60  cd /home
+   61  cd
+   62  ls -latr ; mkdir cs149 ; cd cs149
+   63  date
+   64  pwd
+   65  ls -latr ; mkdir wsA ; cd wsA
+   66  ls -latr
+   67  echo $?
+   68  man ps
+   69  ps aux
+   70  top
+   71  wget https://github.com/torvalds/linux/archive/master.zip
+   72  unzip master.zip
+   73  sudo apt install unzip
+   74  unzip master.zip
+   75  cd linux-master
+   76  pwd
+   77  alias l='ls -latr'
+   78  l
+   79  find . -name mem.c
+   80  find . -name mem.c | xargs head
+   81  find . -name mem.c | xargs grep 86
+   82  cd..
+   83  cd ..
+   84  pwd
+   85  pstree
+   86  ps -a -f -x
+   87  ps -a -f -x | more
+   88  top
+   89  man kill
+   90  echo $?
+   91  echo $$
+   92  cd ~
+   93  cd cs149
+   94  cd wsA
+   95  ls | wc
+   96  ls | sort
+   97  ls | sort | wc
+   98  ls -latr /bin/ >a.out
+   99  cat a.out | more
+  100  strace ls
+  101  sudo apt install strace
+  102  strace ls
+  103  du -sh
+  104  df -i
+  105  history > worksheetA.log
+  106  tail worksheetA.log
+  107  cat worksheetA.log
+  108  sudo apt update
+  109  sudo apt install build-essential qemu-system-mips qemu-system-riscv
+  110  cd ~
+  111  git clone https://github.com/mit-pdos/xv6-riscv.git
+  112  cd xv6-riscv
+  113  make qemu
+  114  sudo apt update
+  115  sudo apt install git autoconf automake libtool texinfo wget make gcc g++ pkg-config libglib2.0-dev libpixman-1-dev
+  116  # Create a folder for building the toolchain
+  117  mkdir -p ~/riscv && cd ~/riscv
+  118  # Download and build the RISC-V GNU toolchain
+  119  git clone --recursive https://github.com/riscv/riscv-gnu-toolchain
+  120  cd riscv-gnu-toolchain
+  121  ./configure --prefix=/usr/local --with-arch=rv64gc --with-abi=lp64d
+  122  sudo make -j$(nproc)
+  123  sudo apt install qemu qemu-system-misc qemu-system-riscv
+  124  sudo apt update
+  125  sudo apt install autoconf automake autotools-dev curl libmpc-dev libmpfr-dev libgmp-dev gawk build-essential bison flex texinfo gperf libtool patchutils bc zlib1g-dev
+  126  cd ~/riscv/riscv-gnu-toolchain
+  127  mkdir -p build
+  128  cd build
+  129  ../configure --prefix=/usr/local --with-arch=rv64gc --with-abi=lp64d
+  130  make -j$(nproc)
+  131  sudo apt install qemu-system
+  132  which qemu-system-riscv64
+  133  cd ~/riscv/riscv-gnu-toolchain
+  134  make -j$(nproc)
+  135  cd ~/xv6-riscv
+  136  make clean
+  137  make qemu
+  138  export PATH=$HOME/riscv/riscv-gnu-toolchain/build/bin:$PATH
+  139  cd ~/xv6-riscv/user
+  140  cd ~/xv6-riscv
+  141  notepad Makefile
+  142  notepad sleep.c   # or use nano/vim if on Linux terminal
+  143  nano ~/xv6-riscv/user/sleep.c
+  144  cd ~/xv6-riscv/user
+  145  nano sleep.c
+  146  cd ~/xv6-riscv
+  147  nano Makefile
+  148  make clean
+  149  make qemu
+  150  sleep 10
+  151  # Install the pre-built RISC-V toolchain
+  152  sudo apt-get update
+  153  sudo apt-get install -y git build-essential gdb-multiarch qemu-system-misc gcc-riscv64-linux-gnu binutils-riscv64-linux-gnu
+  154  # Verify installation
+  155  riscv64-linux-gnu-gcc --version
+  156  cd ~
+  157  # Clone the correct repository for the assignment
+  158  git clone git://g.csail.mit.edu/xv6-labs-2023
+  159  cd xv6-labs-2023
+  160  cd ~/xv6-labs-2023/user
+  161  nano sleep.c
+  162  cd ~/xv6-labs-2023
+  163  nano Makefile
+  164  cd ~/xv6-labs-2023
+  165  make qemu
+  166  cd ~/xv6-labs-2023
+  167  make qemu
+  168  ```
+
+When you see the `$` prompt in xv6, just type:
+```
+  169  sleep 10
+  170  cd ~/xv6-labs-2023
+  171  ./grade-lab-util sleep
+  172  history > worksheet1.log
